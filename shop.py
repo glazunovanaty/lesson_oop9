@@ -1,4 +1,4 @@
-from classes.products import Electronics, Clothing
+from classes.products import Electronics, Clothing, CleaningProduct
 from classes.users import Customer, Admin
 from classes.shoping_carts import ShoppingCart
 
@@ -6,6 +6,8 @@ from classes.shoping_carts import ShoppingCart
 # Создаем продукты
 laptop = Electronics(name="Ноутбук", price=120000, brand="Dell", warranty_period=2)
 tshirt = Clothing(name="Футболка", price=200, size="M", material="Хлопок")
+wash_gel = CleaningProduct(name="Гель для стирки", price=300, volume=1000, ingredients=["вода", "поверхностно-активные вещества", "консерванты"])
+
 
 # Создаем пользователей
 customer = Customer(username="Mikhail", email="python@derkunov.ru", address="033 Russ Bur")
@@ -15,6 +17,7 @@ admin = Admin(username="root", email="root@derkunov.ru", admin_level=5)
 cart = ShoppingCart()
 cart.add_item(laptop, 1)
 cart.add_item(tshirt, 3)
+cart.add_item(wash_gel, 2)
 cart.add_customer(customer)
 cart.add_admin(admin)
 
